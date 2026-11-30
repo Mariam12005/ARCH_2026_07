@@ -250,7 +250,15 @@ Looking back at the journey from A1 to A5, one of my main takeaways is that taki
 
 **Name:** [Eda]
 
+My future use
 
+As a Building Design student, I can see myself use openBIM to check whether the information in a model is a ready to be used by others. For example, if engineer needs a model for an energy analysis, it matters whether the relevant spaces and building elements have the information needed for the calculations. I could imagine exploring this in my bachelor project by looking at what can be reused from an IFC model and what still needs to be added manually. In my future work, I think this approach could help me ask more specific questions when information is handed over between discipline.
+
+Wrap up
+
+Working with fire evacuation made me realise how much though goes into defining a check. A question like “Can people evacuate safely” is too broad for a script to answer on its own. It helps to start with a smaller question, such as whether the model contains the information needed to check the clear width of a door along an escape route. It the width is missing; someone needs to look into the model data. If the width is available and falls below the requirement, that calls or review of the design. I found this distinction important because the two results lead to different actions.
+
+Working with Python and IfcpenShell also gave me a clearer idea of where automation can help. I can see its value when the same question has to be checked for many elements, especially if the result makes it easy to see which ones need follow up. If I were to do a similar project again, I would start by testing one clearly defined check on a few objects. That would help med understand the results before applying the check to the whole model.
 
 ---
 
